@@ -1,0 +1,2 @@
+import{_ as o,o as t,b as a,a as s,f as c,n as i}from"./entry.qjsOf_yc.js";const r={name:"UpCIcon",props:{icon:{default:null,type:[Object,Function]},size:{default:"md",type:String,validator:e=>["sm","md","lg","xl"].includes(e)}},emits:["mounted"],mounted(){this.$emit("mounted")}};function l(e,m,n,d,u,p){return t(),a("div",{class:i(`air3-icon ${n.size}`)},[(t(),s(c(n.icon)))],2)}var _=o(r,[["render",l]]);export{_ as default};
+//# sourceMappingURL=https://upwork-usw2-staging-assets-jsmaps.s3.us-west-2.amazonaws.com/MonetizationUiNuxt/_nuxt/icon.CQyo4tnH.js.map

@@ -1,0 +1,2 @@
+import{m as e}from"./media-query.CUQRMhKk.js";var a={data(){return{mq:e.data()}},computed:{isMobileView(){var t;return(t=this.mq)==null?void 0:t.mobile},isTabletView(){var t;return(t=this.mq)==null?void 0:t.tablet}},created(){e.install(this)}};export{a as m};
+//# sourceMappingURL=https://upwork-usw2-staging-assets-jsmaps.s3.us-west-2.amazonaws.com/MonetizationUiNuxt/_nuxt/media-query.X2M07WTv.js.map

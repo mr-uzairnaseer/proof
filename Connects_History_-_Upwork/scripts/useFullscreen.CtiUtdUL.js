@@ -1,0 +1,2 @@
+import{a3 as e}from"./entry.qjsOf_yc.js";function p({openEvent:r,emit:u}){const n=e(!1),l=e(!1),s=e(null);return{isConsumerOpen:n,isFullscreenOpen:l,openFullscreen:()=>(l.value=!0,new Promise(o=>{s.value=o})),onFullscreenOpened:()=>{n.value=!0,u(r),s.value()}}}export{p as u};
+//# sourceMappingURL=https://upwork-usw2-staging-assets-jsmaps.s3.us-west-2.amazonaws.com/MonetizationUiNuxt/_nuxt/useFullscreen.CtiUtdUL.js.map
